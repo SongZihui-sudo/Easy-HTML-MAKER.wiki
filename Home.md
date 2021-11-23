@@ -9,6 +9,8 @@ welcome to visit s-zh.space which is made by this tools.
 
 2.terminal theme     
 
+3.simple theme   
+
 ### extensions   
 1.Pi-Dashboard   
 
