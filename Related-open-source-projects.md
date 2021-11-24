@@ -6,6 +6,6 @@ Weathor-io author HaiYong
 
 terminal theme Modified from author Nots       
 
-Bionic theme Modified css from author 
+Bionic theme Modified css from author Effort
  
 
