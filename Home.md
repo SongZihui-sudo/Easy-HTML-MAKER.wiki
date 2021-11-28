@@ -11,6 +11,8 @@ welcome to visit s-zh.space which is made by this tools.
 
 3.Bionic theme   
 
+4.saibo theme   
+
 ### extensions   
 1.Pi-Dashboard   
 
